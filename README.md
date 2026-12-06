@@ -12,7 +12,7 @@
 
 ## 本地安装
 
-1. [下载源码 ZIP](https://github.com/xyx007/yuan-tag/archive/refs/heads/main.zip) 并解压，或克隆本仓库。
+1. [下载 Chrome 扩展 ZIP（v0.2.3）](https://github.com/xyx007/yuan-tag/releases/download/v0.2.3/yuan-tag-v0.2.3.zip) 并解压，或克隆本仓库。
 2. 在 Chrome 120 或更新版本中打开 `chrome://extensions`，开启开发者模式。
 3. 点击「加载已解压的扩展程序」，选择包含 `manifest.json` 的目录。
 
