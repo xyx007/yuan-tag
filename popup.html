@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>元价签 · YuanTag</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header class="brand">
+      <img src="icons/icon128.png" alt="" width="36" height="36">
+      <h1>元价签 · YuanTag</h1>
+      <span id="version" class="version"></span>
+    </header>
+
+    <main>
+      <section class="site" aria-labelledby="site-title">
+        <div class="site-row">
+          <div class="site-details">
+            <h2 id="site-title">当前网站</h2>
+            <p id="page-state">正在读取…</p>
+          </div>
+          <label class="switch">
+            <span class="sr-only">在当前网站换算成人民币</span>
+            <input id="enabled" type="checkbox" role="switch" aria-describedby="explain" disabled>
+            <span class="track" aria-hidden="true"></span>
+          </label>
+        </div>
+        <p id="explain" role="status"></p>
+      </section>
+
+      <div id="site-currency" class="currency" hidden>
+        <label for="dollar-currency">此网站当前币种</label>
+        <select id="dollar-currency" aria-describedby="currency-hint currency-status" disabled>
+          <option id="auto-dollar-option" value="">自动判断</option>
+          <optgroup id="manual-currency-options" label="手动选择"></optgroup>
+        </select>
+        <p id="currency-hint" class="hint">仅用于未标明币种的 $ 价格。</p>
+        <p id="currency-status" class="hint" role="status"></p>
+      </div>
+
+      <section class="rates" aria-labelledby="rate-title">
+        <div class="rate-header">
+          <h2 id="rate-title">参考汇率</h2>
+          <button type="button" id="refresh" aria-label="更新汇率" disabled>更新</button>
+        </div>
+        <dl id="rate-grid" class="rate-grid" aria-live="polite" aria-atomic="true" hidden></dl>
+        <p id="rate-currency-hint" class="hint" role="status" hidden>币种不明确，请在上方选择。</p>
+        <p id="rate-when" class="hint" role="status"></p>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
